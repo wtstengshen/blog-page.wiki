@@ -80,7 +80,7 @@ Iterator实现类源码中的remove方法代码实现：
                 ArrayList.this.remove(lastRet);
                 cursor = lastRet;
                 lastRet = -1;
-                expectedModCount = modCount;
+                expectedModCount = modCount;// 第10行
             } catch (IndexOutOfBoundsException ex) {
                 throw new ConcurrentModificationException();
             }
