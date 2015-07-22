@@ -1,5 +1,11 @@
 Welcome to the blog
 
+2015-07-22
+
+[ConcurrentModificationException异常是怎么回事][3]
+
+[3]https://github.com/wtstengshen/blog-page/wiki/ConcurrentModificationException%E5%BC%82%E5%B8%B8%E6%98%AF%E6%80%8E%E4%B9%88%E5%9B%9E%E4%BA%8B
+
 2015-07-20
 
 [左旋字符串][2]
