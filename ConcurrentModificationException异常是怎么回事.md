@@ -89,5 +89,11 @@ Iterator实现类源码中的remove方法代码实现：
 这个方法为什么没有问题，就是在第10行，重新设置了expectedModCount的值和modCount相等。所以在 **单线程中** 使用迭代器
 对集合进行修改是没有问题的。我这里把加了一个限定条件，单线程，那么多线程中如何搞这个东西呢，看下回分解。
 
+欢迎拍砖；
 
+作者 [@悠悠小竹子][1]
 
+博客 [iocoding][2]
+
+[1]: https://github.com/wtstengshen/blog-page
+[2]: http://blog.iocoding.com
