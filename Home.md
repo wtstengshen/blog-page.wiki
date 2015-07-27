@@ -1,5 +1,10 @@
 Welcome to the blog
 
+2015-07-27
+
+[再续ConcurrentModificationException][4]
+[4]:https://github.com/wtstengshen/blog-page/wiki/%E5%86%8D%E7%BB%ADConcurrentModificationException
+
 2015-07-22
 
 [ConcurrentModificationException异常是怎么回事][3]
