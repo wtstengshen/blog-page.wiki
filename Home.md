@@ -1,5 +1,11 @@
 Welcome to the blog
 
+2015-08-10
+
+[Integer的-128至127][5]
+
+[5]:[https://github.com/wtstengshen/blog-page/wiki/Integer%E7%9A%84-128%E8%87%B3127]
+
 2015-07-27
 
 [再续ConcurrentModificationException][4]
