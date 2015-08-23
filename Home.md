@@ -4,7 +4,7 @@ Welcome to the blog
 
 [Integer的-128至127][5]
 
-[5]:https://github.com/wtstengshen/blog-page/wiki/Integer%E7%9A%84-128%E8%87%B3127
+[5]:https://github.com/wtstengshen/blog-page/wiki/Integer%E7%9A%84%20-128%E8%87%B3127
 
 2015-07-27
 
