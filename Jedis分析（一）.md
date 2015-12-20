@@ -45,9 +45,7 @@ Protocol类提供了对上边说的协议的解析功能，整体的网络交互
 后续对Jedis的主要进行进行详细分析，本篇完；
 
 作者 [@悠悠小竹子][1001]
-
 博客 [iocoding][1002]
-
-[1]: http://redis.io/topics/protocol
 [1001]: https://github.com/wtstengshen/blog-page
 [1002]: http://blog.iocoding.com
+[1]: http://redis.io/topics/protocol
