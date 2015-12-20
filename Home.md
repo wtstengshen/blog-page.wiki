@@ -1,8 +1,6 @@
 Welcome to the blog
 
-
 [Jedis分析（一）][7]
-
 [7]:https://github.com/wtstengshen/blog-page/wiki/Jedis%E5%88%86%E6%9E%90%EF%BC%88%E4%B8%80%EF%BC%89
 --
 [Round-Robin][6]
