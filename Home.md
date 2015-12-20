@@ -1,6 +1,16 @@
 Welcome to the blog
 
-2015-08-10
+2015-12-20
+
+[Jedis分析（一）][7]
+
+[7]:https://github.com/wtstengshen/blog-page/wiki/Jedis%E5%88%86%E6%9E%90%EF%BC%88%E4%B8%80%EF%BC%89
+
+2015-10-11
+
+[Round-Robin][6]
+
+[6]:https://github.com/wtstengshen/blog-page/wiki/Round-Robin
 
 [Integer的-128至127][5]
 
