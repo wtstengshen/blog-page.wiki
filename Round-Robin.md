@@ -58,6 +58,7 @@ Round Robin：轮询调度算法，是最长用的负载均衡的算法，在分
 其实，负载均衡的调度算法有很多，就拿LVS来说，有10多种，每一种都有自己的使用范围，下一步准备看一下优秀的开源软件的调度算法是如何写的，本文完；
 
 作者 [@悠悠小竹子][1001]
+
 博客 [iocoding][1002]
 [1001]: https://github.com/wtstengshen/blog-page
 [1002]: http://blog.iocoding.com
