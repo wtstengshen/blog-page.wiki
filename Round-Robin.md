@@ -56,3 +56,8 @@ Round Robin：轮询调度算法，是最长用的负载均衡的算法，在分
 ```
 根据权重进行轮训，需要考虑currentWeight变量的问题，其实就是按照currentWeight变量，来判断当前选择那台机器，使用最大公约数作为每次currentWeight变量的递减步长；
 其实，负载均衡的调度算法有很多，就拿LVS来说，有10多种，每一种都有自己的使用范围，下一步准备看一下优秀的开源软件的调度算法是如何写的，本文完；
+
+作者 [@悠悠小竹子][1001]
+博客 [iocoding][1002]
+[1001]: https://github.com/wtstengshen/blog-page
+[1002]: http://blog.iocoding.com
