@@ -1,7 +1,7 @@
 本文主要分析一下Jedis的Socket的的部分，主要是Jedis的redis.clients.jedis.Connection类中的connect()方法；主要原因是，最近公司上线几台job机器的TCP连接很高，排查了一下TCP的连接的问题，同时在使用Jedis编写redis监控的时候发现了一些其他关于TCP的问题，一并总结一下。
 ####1，TCP正常情况，建立连接和断开连接的过程
 
-![cmd-markdown-logo](http://7xkio7.com1.z0.glb.clouddn.com/tcp%E6%AD%A3%E5%B8%B8%E6%83%85%E5%86%B5%E5%BB%BA%E7%AB%8B%E5%92%8C%E6%96%AD%E5%BC%80%E8%BF%9E%E6%8E%A5.png)
+![tcp三次握手和四次挥手](http://7xkio7.com1.z0.glb.clouddn.com/tcp%E6%AD%A3%E5%B8%B8%E6%83%85%E5%86%B5%E5%BB%BA%E7%AB%8B%E5%92%8C%E6%96%AD%E5%BC%80%E8%BF%9E%E6%8E%A5.png)
 
 正常情况下，tcp的三次握手和四次挥手的过程，这里主要说的是正常关闭连接的时候，主动发起FIN请求，在进入Time_wait状态会停留[2MSL][1]的时间用于重发ACK，所以正常情况下，只要是主动断开连接的一方，都会在Time_wait状态停留一段时间；
 我在使用Jedis监控redis服务器是，会每隔一段时间向redis服务器发送ping命令，然后得到响应，最后关闭连接；使用netstat命令查看客户端的tcp状态的时候，并没有发现time_wait状态，很是好奇怎么回事。
