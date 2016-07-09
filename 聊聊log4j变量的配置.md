@@ -52,7 +52,9 @@ log4j.appender.file.File=${log_path}${log_work_path}/logs/log4j.log
 
 　　wf框架是在com.bj58.wf.core.WF类的static代码块中调用initConfigFile方法，加载log4j的配置文件。所以我们设置变量有几种解决方案：
 > 1，在tomcat启动脚本中添加jvm自定义参数；
+
 > 2，自定义一个Servlet的ServletContextListener，在listener中设置变量的值；
+
 > 3，在设置变量的代码之后，再次调用log4j的PropertyConfigurator方法
 
 　　不建议采用第3中方法，因为wf本身设置了一些properties属性，有兴趣可以看一下wf的源码；对于第1中方案，有他的好处，但是不灵活，所以一般情况下建议采用第2中方案；
