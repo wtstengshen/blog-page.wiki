@@ -1,6 +1,6 @@
 　　前两天业务端微信推送了 log4j自定义日志文件和动态配置路径 的文章，在项目中还是经常用到的，今天咱们就一起扒一扒log4j是如何
 实现变量动态配置以及如何在的wf中使用；
-####1，log4j动态变量解析源码实现
+####一，log4j动态变量解析源码实现
 　　如果去百度或者Google搜一下log4j配置${log_path}这样的变量之后，如何设置log_path变量的值，基本上有两种方式：
 > 1.JVM添加自定义参数，例如:-Dlog_path=<value>
 
@@ -45,7 +45,7 @@ log4j.appender.file.File=${log_path}${log_work_path}/logs/log4j.log
 　　总结一下，源码中对变量的赋值主要调用了System.getProperty,如果不存在调用props.getProperty，
 这里的props就是加载log4j.properties文件之后转换成的Properties对象。
 
-####2,wf框架集成
+####二，wf框架集成
 　　前边我们了解了log4j是如何对我们配置的变量进行赋值，所以结合wf框架聊聊具体操作:
 #####2.1 如何在Java代码中动态指定变量的值
 　　如果在代码中动态指定log4j配置变量的值，应该在加载log4j配置文件之前直接调用System.setProperty设置变量值即可。
@@ -83,6 +83,6 @@ log4j.appender.file.File=${log_path}${log_work_path}/logs/log4j.log
 灵活输出。这样做首先有一定的运维规范，打印的日志文件都放在自己项目的tomcat路径下，相互之间没有影响，日志输出也很清晰并且很有条理，
 在定时删除日志的时候，脚本也很好写，不用到处找目录。
 
-####3,总结
+####三，总结
 　　我们了解了log4j源码中到底是如何对我们配置的变量进行替换的，结合我们实际的应用的wf框架，应该如何对日志文件进行合理的规划，
 欢迎大家交流和拍砖；
