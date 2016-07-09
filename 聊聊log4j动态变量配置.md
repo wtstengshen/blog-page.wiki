@@ -1,7 +1,7 @@
 　　前两天业务端微信推送了 log4j自定义日志文件和动态配置路径 的文章，在项目中还是经常用到的，今天咱们就一起扒一扒log4j
-的1.2.17是如何实现变量动态配置，如何和我们用的wf或者scf集成；
+的1.2.17是如何实现变量动态配置以及如何和我们用的wf或者scf集成；
 ####1，log4j变量配置的源码实现
-　　如果你去百度或者Google搜一下log4j配置了${log_path}这样的变量之后，如何设置log_path变量的值，基本上有两种方式：
+　　如果你去百度或者Google搜一下log4j配置${log_path}这样的变量之后，如何设置log_path变量的值，基本上有两种方式：
 > 1.JVM添加自定义参数，例如:-Dlog_path=<value>
 
 > 2.程序里调用System.setProperty("log_path","xxx");
@@ -45,7 +45,7 @@ log_work_path=/work
 log4j.appender.file.File=${log_path}${log_work_path}/logs/log4j.log
 ```
 ####2,wf框架集成
-　　前边我们知道了log4j是在什么时候和如何对我们配置的变量进行替换的，所以结合wf狂嗨聊聊应该如何搞:
+　　前边我们知道了log4j是在什么时候以及如何对我们配置的变量进行替换的，所以结合wf框架聊聊应该如何搞:
 #####2.1 代码中动态指定变量的值
 　　在代码中动态指定log4j配置中变量的值，那么就在加载log4j配置文件之前直接调用System.setProperty设置变量值即可。
 
