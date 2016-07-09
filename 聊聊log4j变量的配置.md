@@ -7,7 +7,8 @@
 
 　　如果看过log4j的Java Doc或者源码，其实还有另外一种方式比较
 适合目前项目使用；
-　　先看看代码中是如何进行变量替换的，log4j的夹在properties文件的入口类：
+
+　　先看看代码中是如何进行变量替换的，log4j的加载properties配置文件的入口类：
 ```java
 // 方法调用顺序
 PropertyConfigurator.configure(Properties properties)-->
