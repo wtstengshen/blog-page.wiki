@@ -36,8 +36,7 @@ if(replacement != null) {
 }
 ```
 　　可以看到代码中做了两次获取变量值的获取：先从JVM系统配置的自定义参数中获取，如果为null，再从配置的log4j的properties文件中获取是否有该变量值的配置。
-　　
-　　看了代码之后还有意外发现，设置变量的值，还可以在properties配置文件还可以这样写：
+    看了代码之后还有意外发现，设置变量的值，还可以在properties配置文件还可以这样写：
 ```java
 log_path=/Users/pc/home
 log_work_path=/work
