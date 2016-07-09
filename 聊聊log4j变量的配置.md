@@ -2,6 +2,7 @@
 ####1，log4j变量配置的源码实现
 　　如果你去百度或者Google搜一下log4j配置了${log_path}这样的变量之后，我们如何设置logPath变量的值，基本上有两种方式：
 > 1.jvm添加自定义参数，例如:-Dlog_path=<value>
+
 > 2.程序里调用System.setProperty("log_path","....");
 
 　　如果看过log4j的Java Doc或者源码，其实还有另外一种方式比较
