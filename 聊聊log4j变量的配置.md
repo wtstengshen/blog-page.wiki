@@ -36,6 +36,7 @@ if(replacement != null) {
 }
 ```
 　　可以看到代码中做了两次获取变量值的获取：先从JVM系统配置的自定义参数中获取，如果为null，再从配置的log4j的properties文件中获取是否有该变量值的配置。
+　　
 　　看了代码之后还有意外发现，设置变量的值，还可以在properties配置文件还可以这样写：
 ```java
 log_path=/Users/pc/home
@@ -47,7 +48,9 @@ log4j.appender.file.File=${log_path}${log_work_path}/logs/log4j.log
 　　结合wf项目聊聊如果想对log4j的一些配置变量化，应该如何搞:
 #####2.1 代码中动态指定变量的值
 　　在代码中动态指定log4j配置中变量的值，那么就在加载log4j配置文件之前直接调用System.setProperty设置变量值即可。
+
 　　那么问题就来了，wf框架是在什么地方加载log4j配置文件的？
+
 　　wf框架是在com.bj58.wf.core.WF类的static代码块中调用initConfigFile方法，加载log4j的配置文件。所以我们设置变量有几种解决方案：
 > 1，在tomcat启动脚本中添加jvm自定义参数；
 > 2，自定义一个Servlet的ServletContextListener，在listener中设置变量的值；
