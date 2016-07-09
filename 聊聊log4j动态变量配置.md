@@ -6,8 +6,6 @@
 
 > 2.程序里调用System.setProperty("log_path","xxx");
 
-　　如果看过log4j的Java Doc或者源码，其实还有另外一种方式比较适合目前项目使用；
-
 　　先看看代码中是如何进行变量替换的，log4j的加载properties配置文件的入口类：
 ```java
 // 方法调用顺序
