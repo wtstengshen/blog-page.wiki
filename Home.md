@@ -1,8 +1,8 @@
 Welcome to the blog
 
 [聊聊log4j动态变量配置][8]
-[8]:https://github.com/wtstengshen/blog-page/wiki/%E8%81%8A%E8%81%8Alog4j%E9%85%8D%E7%BD%AE%E5%8F%98%E9%87%8F%E5%8C%96
-
+[8]:https://github.com/wtstengshen/blog-page/wiki/%E8%81%8A%E8%81%8Alog4j%E5%8A%A8%E6%80%81%E5%8F%98%E9%87%8F%E9%85%8D%E7%BD%AE
+--
 [Jedis分析（一）][7]
 [7]:https://github.com/wtstengshen/blog-page/wiki/Jedis%E5%88%86%E6%9E%90%EF%BC%88%E4%B8%80%EF%BC%89
 --
