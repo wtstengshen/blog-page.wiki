@@ -66,7 +66,7 @@ log4j.appender.file.File=${log_path}${log_work_path}/logs/log4j.log
 
 #####2.2 对于自定义输出文件的日志，是否有更好的方式来编写文件的路径
 　　项目中我们基本上是对日志路径进行一次配置以后很少更改，在配置日志路径的时候需要一些规范的，比如：我们要把日志放到自己项目
-的tomcat目录下，不要出现A项目的日志放到B项目下了，或者放到了公共目录下了。
+的tomcat目录下，不要出现A项目的日志放到B项目或者公共目录下。
 所以可以这样写：
 
     log4j.appender.web.File=${catalina.base}/wf/logs/xxx.log
@@ -79,7 +79,7 @@ log4j.appender.file.File=${log_path}${log_work_path}/logs/log4j.log
 　　如果项目中的日志文件没有限制root log file path，写的输出到哪里都有，比如：
 
     log4j.appender.xxx.File = /opt/wf/logs/xxx/xxx.log
-　　如果每个人都随意输出到不同的路径下，这不叫灵活，这叫乱，所以项目中一定要规范定义好root file path，在这个目录下，可以进行
+　　如果每个人都随意输出到不同的路径下，这不叫灵活，这叫乱，所以项目中一定要规范定义好root file path,在这个目录下，可以进行
 灵活输出。这样做首先有一定的运维规范，打印的日志文件都放在自己项目的tomcat路径下，相互之间没有影响，日志输出也很清晰并且很有条理，
 在定时删除日志的时候，脚本也很好写，不用到处找目录。
 
